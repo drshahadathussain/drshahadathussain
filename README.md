@@ -10,7 +10,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-a6ce39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-4355-2169)
 [![Substack](https://img.shields.io/badge/Substack-ff6719?style=for-the-badge&logo=substack&logoColor=white)](https://drshahadathussain.substack.com)
 
-**Research Associate · NYU Abu Dhabi · Abu Dhabi, UAE**
+**Associate Research Scientist · NYU Abu Dhabi · Abu Dhabi, UAE**
 
 </div>
 
