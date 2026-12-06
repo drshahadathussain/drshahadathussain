@@ -142,6 +142,8 @@ I write code to process, analyse, and model experimental data — not as a separ
 
 **Peer-Reviewed Journals**
 
+- **[Chopped fibers & thermal annealing effects in fiber-reinforced TPMS lattices](Do chopped fibers matter? Process–structure–property relationships and thermal annealing effects in fiber-reinforced TPMS lattices)**
+- *Progress in Additive Manufacturing*, 2026, Vol. 11, pp. 8199–8219 — 3D-printed gyroid TPMS lattices; 5 polymers (VeroWhite, Nylon 12, ABS, PLA-CF, PPA-CF); toughness up to 60%; stress localization and ductility trade-off
 - **[Microstructural & Surface Analysis of NiTi TPMS Lattice Sections (LPBF)](https://www.sciencedirect.com/science/article/pii/S1526612523007405)**  
   *Journal of Manufacturing Processes*, 2023, Vol. 102, pp. 375–386 — Primitive & Gyroid topologies; Ni evaporation, oxide/Ti-rich phase formation, effect of LPBF parameters on phase distribution
 - **[Imperfections in NiTi TPMS Lattice Layers Fabricated via LPBF](https://www.mdpi.com/1996-1944/15/22/7950)**  
